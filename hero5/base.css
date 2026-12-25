@@ -1,0 +1,9 @@
+/* зелёный + золото поверх текущих стилей */
+:root{--gold-ink:#1d1503}
+h2 em,h1 em{color:var(--amber2)}
+.fact b{color:var(--amber2)}
+.hero{isolation:isolate;background:radial-gradient(90% 70% at 70% 20%,#0d3b2a 0%,transparent 70%),var(--night)}
+.hero h1{text-wrap:balance}
+.h-proof{display:flex;gap:34px;margin-top:40px}
+@media(max-width:720px){.hero .facts{gap:18px}}
+@media(prefers-reduced-motion:reduce){.hero *{animation:none!important;transition:none!important}}
