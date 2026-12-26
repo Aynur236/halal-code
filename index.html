@@ -265,7 +265,7 @@ body.locked{overflow:hidden}
 .scene:not(.live) *,.obj:not(.live) img{animation-play-state:paused}
 /* агенты летают дорожками внутри блоков, под текстом. Закреплённый слой на всю страницу не возвращать: из-за него прокрутка дёргалась */
 .sec{position:relative}.sec>.wrap{position:relative;z-index:1}
-.sky{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.sky{position:absolute;inset:0;z-index:0;overflow-x:clip;overflow-y:visible;pointer-events:none}
 .lane{position:absolute;left:0;right:0;top:var(--y);height:180px}
 .lane:not(.live){visibility:hidden}.lane:not(.live) i{animation-play-state:paused}
 .lane i{position:absolute;left:0;top:0;width:var(--w);animation:var(--a,skyR) var(--t,30s) linear var(--d,0s) infinite,skyDim var(--t,30s) linear var(--d,0s) infinite}
@@ -275,7 +275,7 @@ body.locked{overflow:hidden}
 @keyframes skyDim{0%,8%{opacity:.75}16%,84%{opacity:.18}93%,100%{opacity:.75}}
 body.locked .lane i{animation-play-state:paused}
 @media(max-width:1300px){@keyframes skyDim{0%,100%{opacity:.24}}}
-@media(max-width:720px){.lane i{width:calc(var(--w)*.55)}}
+@media(max-width:720px){.lane i{width:calc(var(--w)*.55)}#wins .lane{top:calc(100% - 34px)}#about .lane{top:-34px}}
 @media(prefers-reduced-motion:reduce){.sky{display:none}}
 /* 3D-предметы у эфиров, вопросов и формы */
 .obj{pointer-events:none}
@@ -698,7 +698,7 @@ footer a{color:var(--muted)}
 
 <!-- ============ СКОЛЬКО ПЛАТЯТ ============ -->
 <section class="sec" id="prices" style="padding-top:40px">
-  <div class="sky" aria-hidden="true"><div class="lane" style="--y:52%"><i style="--w:180px;--t:34s;--d:-8s;--a:skyL"><img src="v3/media/sky/fly2.webp" alt="" loading="lazy" decoding="async" width="360" height="360"></i></div></div>
+  <div class="sky" aria-hidden="true"><div class="lane" style="--y:-95px"><i style="--w:140px;--t:34s;--d:-8s;--a:skyL"><img src="v3/media/sky/fly2.webp" alt="" loading="lazy" decoding="async" width="360" height="360"></i></div></div>
   <div class="wrap">
     <div class="sec-head up">
       <h2>Что сможешь продавать <em>после курса</em></h2>
@@ -762,7 +762,7 @@ footer a{color:var(--muted)}
 
 <!-- ============ ПЕРВЫЕ ДЕНЬГИ ============ -->
 <section class="sec" id="wins">
-  <div class="sky" aria-hidden="true"><div class="lane" style="--y:83%"><i style="--w:160px;--t:30s;--d:-4s"><img src="v3/media/sky/fly1.webp" alt="" loading="lazy" decoding="async" width="360" height="360"></i></div></div>
+  <div class="sky" aria-hidden="true"><div class="lane" style="--y:calc(100% - 66px)"><i style="--w:130px;--t:30s;--d:-4s"><img src="v3/media/sky/fly1.webp" alt="" loading="lazy" decoding="async" width="360" height="360"></i></div></div>
   <div class="wrap">
     <div class="sec-head up">
       <h2>Первые заказы <em>учеников</em></h2>
@@ -794,7 +794,7 @@ footer a{color:var(--muted)}
 
 <!-- ============ ОБО МНЕ ============ -->
 <section class="sec" id="about">
-  <div class="sky" aria-hidden="true"><div class="lane" style="--y:22%"><i style="--w:130px;--t:32s;--d:-3s"><img src="v3/media/sky/fly3.webp" alt="" loading="lazy" decoding="async" width="360" height="360"></i></div></div>
+  <div class="sky" aria-hidden="true"><div class="lane" style="--y:-60px"><i style="--w:130px;--t:32s;--d:-3s"><img src="v3/media/sky/fly3.webp" alt="" loading="lazy" decoding="async" width="360" height="360"></i></div></div>
   <div class="wrap about">
     <div class="about-photo up"><img src="v3/media/ainur-face.webp" alt="Айнур Ряжапов" width="560" height="560" loading="lazy" decoding="async"></div>
     <div class="up">
@@ -980,7 +980,7 @@ footer a{color:var(--muted)}
 
 <!-- ============ ЗАЯВКА ============ -->
 <section class="sec" id="lead" style="padding-top:40px">
-  <div class="sky" aria-hidden="true"><div class="lane" style="--y:1%"><i style="--w:130px;--t:32s;--d:-4s"><img src="v3/media/sky/fly3.webp" alt="" loading="lazy" decoding="async" width="360" height="360"></i></div></div>
+  <div class="sky" aria-hidden="true"><div class="lane" style="--y:-95px"><i style="--w:130px;--t:32s;--d:-4s"><img src="v3/media/sky/fly3.webp" alt="" loading="lazy" decoding="async" width="360" height="360"></i></div></div>
   <div class="wrap">
     <div class="lead-box up">
       <div>
