@@ -248,7 +248,7 @@ body.locked{overflow:hidden}
 .scene{height:250px;margin:-10px -12px 14px;pointer-events:none;display:flex;justify-content:center;align-items:flex-end}
 .scene>*{position:absolute}
 .hero3{height:232px;width:auto;bottom:16px;left:50%;translate:-50% 0;animation:lev 6s ease-in-out infinite}
-.s2 .hero3{animation-delay:-2s}.s3 .hero3{height:244px;animation-delay:-4s}
+.s2 .hero3{animation-delay:-2s}.s3 .hero3{height:244px;left:47%;animation-delay:-4s}
 .halo{left:50%;bottom:0;width:300px;height:240px;translate:-50% 0;background:radial-gradient(closest-side,rgba(70,214,148,.2),transparent)}
 .s2 .halo,.s3 .halo{background:radial-gradient(closest-side,rgba(240,191,76,.2),transparent)}
 .shade{left:50%;bottom:0;width:170px;height:14px;translate:-50% 0;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.75),transparent);animation:shd 6s ease-in-out infinite}
@@ -718,7 +718,7 @@ footer a{color:var(--muted)}
         <div class="sv-learn" id="svl01"><div><ul><li>Как объяснить нейросети задачу словами и получить готовый сайт</li><li>Скиллы и референсы, чтобы сайт выглядел дорого</li><li>Вёрстка, которая хорошо смотрится на телефоне</li><li>Домен, хостинг и запуск сайта в интернет</li></ul></div></div>
       </article>
       <article class="sv up">
-        <div class="sv-top"><span class="sv-n">02</span><div class="obj sv-obj" aria-hidden="true"><img src="v3/media/obj/s2.webp" alt="" loading="lazy" decoding="async" width="460" height="460"></div></div>
+        <div class="sv-top"><span class="sv-n">02</span><div class="obj sv-obj" aria-hidden="true"><img src="v3/media/obj/s2-2.webp" alt="" loading="lazy" decoding="async" width="460" height="460"></div></div>
         <span class="sv-k">Что продаёшь</span>
         <h3>Лендинг для эксперта</h3>
         <p>Коуч, врач, наставник, репетитор. Тот же навык, другая ниша — и клиентов в ней не меньше.</p>
@@ -843,7 +843,7 @@ footer a{color:var(--muted)}
     <div class="clock up">
       <div>
         <div class="clock-t" id="ckT">Продажи открываем 3 января вечером</div>
-        <p class="clock-s" id="ckS">Первая цена действует до 5 января, 21:00 мск. Потом тарифы дорожают дважды.</p>
+        <p class="clock-s" id="ckS">Цена действует до 7 января, 21:00 мск. Потом тарифы подорожают.</p>
       </div>
       <div class="clock-d" id="ckD" role="timer" hidden>
         <div><b data-cd="d">00</b><span>дней</span></div>
@@ -854,16 +854,15 @@ footer a{color:var(--muted)}
     </div>
     <div class="tariffs">
       <article class="tf up">
-        <div class="scene s1" aria-hidden="true"><i class="halo"></i><img class="hero3" src="v3/media/tariffs/standart.webp" alt="" loading="lazy" decoding="async" width="573" height="640"><i class="shade"></i></div>
+        <div class="scene s1" aria-hidden="true"><i class="halo"></i><img class="hero3" src="v3/media/tariffs/standart-2.webp" alt="" loading="lazy" decoding="async" width="593" height="640"><i class="shade"></i></div>
         <div class="tf-top"><div class="tf-name">СТАНДАРТ</div><span class="tf-seat">15 мест</span></div>
         <h3>Пройти программу</h3>
-        <div class="price"><b data-p="24990,29990,34990">24 990 ₽</b></div>
-        <div class="price-note" data-pn>с 5 января — 29 990 ₽, с 7 января — 34 990 ₽</div>
+        <div class="price"><b data-p="29990,34990">29 990 ₽</b></div>
+        <div class="price-note" data-pn>с 7 января — 34 990 ₽</div>
         <ul class="feat tf-sum">
           <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div>9 живых эфиров и 6 уроков по продажам</div></li>
           <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div>Домашки после каждого эфира</div></li>
           <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div>Закрытый чат и общий мастермайнд</div></li>
-          <li class="yes" data-first-price><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div>Бонус за первую цену: 2 ИИ-агента для поиска и переписки</div></li>
         </ul>
         <div class="tf-push"></div>
         <a class="btn btn-ghost" href="#lead" data-pick="Стандарт">Хочу Стандарт</a>
@@ -887,18 +886,17 @@ footer a{color:var(--muted)}
           <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg><div>Разбор ниши, переписок и переговоров</div></li>
           <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg><div>Еженедельный отчёт о прогрессе</div></li>
         </ul>
-        <div class="bonus" data-first-price><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13"/><path d="M12 7C10.5 4 7 4 7 5.8 7 7 9.5 7 12 7zM12 7c1.5-3 5-3 5-1.2C17 7 14.5 7 12 7z"/></svg><div><h4>Бонус за первую цену</h4><p><b>Агент scout</b> ищет бизнесы без сайта в твоём городе, <b>агент-переговорщик</b> помогает вести переписку. Только тем, кто оплатил до первого повышения.</p></div></div>
         <button class="tf-less" type="button">Свернуть</button>
         </div></div>
       </article>
 
       <article class="tf prem up">
-        <div class="scene s2" aria-hidden="true"><i class="halo"></i><img class="hero3" src="v3/media/tariffs/vip.webp" alt="" loading="lazy" decoding="async" width="621" height="640"><i class="shade"></i><img class="bot b1" src="v3/media/tariffs/bot-green.webp" alt="" loading="lazy" decoding="async" width="191" height="260"><img class="bot b2" src="v3/media/tariffs/bot-gold.webp" alt="" loading="lazy" decoding="async" width="194" height="260"><span class="chip c1">Нейросеть</span><span class="chip c2">ИИ-агенты</span></div>
+        <div class="scene s2" aria-hidden="true"><i class="halo"></i><img class="hero3" src="v3/media/tariffs/vip-2.webp" alt="" loading="lazy" decoding="async" width="596" height="640"><i class="shade"></i><img class="bot b1" src="v3/media/tariffs/bot-green.webp" alt="" loading="lazy" decoding="async" width="191" height="260"><img class="bot b2" src="v3/media/tariffs/bot-gold.webp" alt="" loading="lazy" decoding="async" width="194" height="260"><span class="chip c1">Нейросеть</span><span class="chip c2">ИИ-агенты</span></div>
         <div class="tf-top"><div class="tf-name">VIP</div><span class="tf-seat">10 мест</span></div>
         <span class="tf-badge">Рекомендую</span>
         <h3>Программа и инструменты</h3>
-        <div class="price"><b data-p="39990,49990,59990">39 990 ₽</b></div>
-        <div class="price-note" data-pn>с 5 января — 49 990 ₽, с 7 января — 59 990 ₽</div>
+        <div class="price"><b data-p="49990,59990">49 990 ₽</b></div>
+        <div class="price-note" data-pn>с 7 января — 59 990 ₽</div>
         <div class="price-note">можно оплатить сразу или в рассрочку</div>
         <ul class="feat tf-sum">
           <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div>Вся программа Стандарта</div></li>
@@ -933,11 +931,11 @@ footer a{color:var(--muted)}
       </article>
 
       <article class="tf mentor up">
-        <div class="scene s3" aria-hidden="true"><i class="halo"></i><img class="hero3" src="v3/media/tariffs/nastavnik.webp" alt="" loading="lazy" decoding="async" width="640" height="640"><i class="shade"></i><img class="bot b1" src="v3/media/tariffs/bot-gold.webp" alt="" loading="lazy" decoding="async" width="194" height="260"><img class="bot b2" src="v3/media/tariffs/bot-green.webp" alt="" loading="lazy" decoding="async" width="191" height="260"><img class="bot b3" src="v3/media/tariffs/bot-green.webp" alt="" loading="lazy" decoding="async" width="191" height="260"><span class="chip c1">Нейросеть</span><span class="chip c2">ИИ-агенты</span></div>
+        <div class="scene s3" aria-hidden="true"><i class="halo"></i><img class="hero3" src="v3/media/tariffs/nastavnik-2.webp" alt="" loading="lazy" decoding="async" width="562" height="640"><i class="shade"></i><img class="bot b1" src="v3/media/tariffs/bot-gold.webp" alt="" loading="lazy" decoding="async" width="194" height="260"><img class="bot b2" src="v3/media/tariffs/bot-green.webp" alt="" loading="lazy" decoding="async" width="191" height="260"><img class="bot b3" src="v3/media/tariffs/bot-green.webp" alt="" loading="lazy" decoding="async" width="191" height="260"><span class="chip c1">Нейросеть</span><span class="chip c2">ИИ-агенты</span></div>
         <div class="tf-top"><div class="tf-name">НАСТАВНИЧЕСТВО</div><span class="tf-seat">5 мест</span></div>
         <h3>2 месяца со мной</h3>
-        <div class="price"><b data-p="99990,114990,129990">99 990 ₽</b></div>
-        <div class="price-note" data-pn>с 5 января — 114 990 ₽, с 7 января — 129 990 ₽</div>
+        <div class="price"><b data-p="114990,129990">114 990 ₽</b></div>
+        <div class="price-note" data-pn>с 7 января — 129 990 ₽</div>
         <div class="price-note">можно оплатить сразу или в рассрочку</div>
         <div class="price-note">запись через личный созвон со мной</div>
         <ul class="feat tf-sum">
@@ -1038,7 +1036,7 @@ var CONFIG = {
   start: '10 января',
   // Продажи: всё по Москве.
   open: '2027-01-04T00:00:00+03:00',    // до этого момента висит «Продажи открываем 3 января вечером»; назовут час — вписать его
-  rises: ['2027-01-05T21:00:00+03:00', '2027-01-07T21:00:00+03:00'],   // цены по шагам — в карточках, data-p
+  rises: ['2027-01-07T21:00:00+03:00'],   // цены по шагам — в карточках, data-p; цену участников разборов на сайте не показываем (решение 30.12)
   close: '2027-01-09T21:00:00+03:00',
   telegram: 'ainur_MU_contact',
   whatsapp: '79823776717'    // номер для wa.me, только цифры: '79001234567'; пусто = кнопка WhatsApp скрыта
@@ -1129,7 +1127,7 @@ var SCENES = [
   /* даты потока */
   if (CONFIG.start) document.querySelectorAll('[data-start]').forEach(function(e){ e.textContent = CONFIG.start; e.classList.remove('todo'); });
 
-  /* ===== цены по датам: до открытия → цена 1 → цена 2 → цена 3 → набор закрыт ===== */
+  /* ===== цены по датам: до открытия → цена 1 → цена 2 → набор закрыт ===== */
   var MONTHS = ['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
   var RISES = CONFIG.rises.map(function(d){ return Date.parse(d); }), OPEN = Date.parse(CONFIG.open), CLOSE = Date.parse(CONFIG.close);
   function dayMsk(ts){ var m = new Date(ts + 3 * 36e5); return m.getUTCDate() + ' ' + MONTHS[m.getUTCMonth()]; }
@@ -1156,7 +1154,6 @@ var SCENES = [
       c.b.textContent = rub(now);
       c.note.textContent = x.step < RISES.length ? RISES.slice(x.step).map(function(t, i){ return 'с ' + dayMsk(t) + ' — ' + rub(c.p[x.step + 1 + i]); }).join(', ') : 'больше не изменится';
     });
-    document.querySelectorAll('[data-first-price]').forEach(function(e){ e.hidden = x.step > 0; });
     fitTf();
     var T = $('ckT'), S = $('ckS'), L = $('cmL');
     $('ckD').hidden = $('cmB').hidden = x.state !== 'open';
