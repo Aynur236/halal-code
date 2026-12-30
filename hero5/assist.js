@@ -16,7 +16,7 @@
   function price() { return '<p>Цены сейчас:</p><ul>' + cards().map(function (c) { return '<li><b>' + esc(c.n) + ' — ' + esc(c.p) + '</b><br><small>' + esc(c.up) + '</small></li>'; }).join('') + '</ul><p>' + esc(txt('#ckT')) + '.</p>' + go('#tariffs', 'Открыть тарифы'); }
   function one(i) { return function () { var c = cards()[i]; return '<p><b>' + esc(c.n) + ' — ' + esc(c.p) + '</b>, ' + esc(c.seat) + '. ' + esc(c.up) + '.</p><ul>' + c.li.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ul>' + go('#tariffs', 'Посмотреть всё, что входит'); }; }
   function program() { return '<p>9 живых эфиров и 6 уроков по продажам в записи:</p><ul>' + (window.PROGRAM || []).filter(function (x) { return /^0[1-9]$/.test(x.n); }).map(function (x) { return '<li>' + esc(x.k) + ': ' + esc(x.t) + '</li>'; }).join('') + '</ul>' + go('#program', 'Программа подробно'); }
-  var start = (window.CONFIG && CONFIG.start) || '10 января';
+  var start = (window.CONFIG && CONFIG.start) || '12 января';
   /* q — кнопка-вопрос, k — [шаблон, вес], a — ответ */
   var KB = {
     newbie: { q: 'Справлюсь без опыта?', k: [[/опыт|нович|с нуля|полный ноль|чайник/, 3], [/программист|программиров|кодить|писать код|не умею|не шарю|сложно|справлюсь|получится ли|смогу/, 2]], a: function () { return '<p>Справишься, опыт не нужен. Обучение как раз для тех, кто никогда не писал код: ты объясняешь задачу словами, а код пишет нейросеть.</p><p>Если на старте что-то не получится с установкой, поможем в чате.</p>'; } },
